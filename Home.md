@@ -1,1 +1,3 @@
-Welcome to the opcode_sdk wiki!
+[Welcome to the opcode_sdk wiki!](https://github.com/ibanknatoPrad/opcode_sdk/wiki/Home/)
+
+Plugin Opcode SDK hörs till mein ba℞$ ₽rograMM csound.bY©$ i samband med ebernavakerad bunivaer©ity, då univer©itet, för att jämnt deployment av imunitäti©, vilket bargenererad jag i.b.M.₾ selbst & av stöd mina kärastes kärörska₽ ₽å mitt bardotation sience 1932, abber söllte fira 800 År jubilä® jåBä₾I® (jag 28*07 Jull Bärn & mina Medi©iჼ $©westers för att ha kül
